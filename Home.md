@@ -14,6 +14,19 @@ Este proyecto tiene como objetivo aplicar las herramientas del método Scrum en 
 - Gestionar tareas.
 - Aplicar reglas de negocio realistas.
 - Trabajar siguiendo los principios y eventos de Scrum.
+
 ## Objetivos
-Obtener las habilidades necesarias para utilizar
+
+- Obtener las habilidades necesarias para utilizar las herramientas de SCRUM en el desarrollo de proyectos ágiles, aplicando el flujo de trabajo por medio iteraciones, propias del método mencionado con anterioridad en un plazo de 2 días y medio de trabajo. 
+- Desarrollar una página o aplicación web para la gestión de proyectos y tareas por medio del uso de herramientas de programación cómo Visual Studio Code en un plazo de 2 días y medio de trabajo.
+- Desarrollar nuestras habilidades de colaboración con todos los miembros del equipo, logrando la probabilidad de ocurrencia de errores ocasionadas por falta de comunicación entre los distintas partes del proyecto.
+- Desarrollar un producto que se adapte a las necesidades del cliente, adaptándonos a la filosofía de la generación de proyectos ágiles. 
+
+## Roles
+- Francisco: Escritura y documentación (Readme, wiki)
+- Jair: Lider de Proyecto
+- Raúl: Programación
+- Antonio: Apoyo de tareas
+- Magaña: Presentación
+
 ## Alcance
