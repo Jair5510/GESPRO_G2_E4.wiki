@@ -27,7 +27,7 @@ Este proyecto tiene como objetivo aplicar las herramientas del método Scrum en 
 - Jair: Lider de Proyecto
 - Raúl: Programación
 - Antonio: Apoyo de tareas
-- Magaña: Presentación
+- Magaña: Desarrollador de apoyos visuales
 
 ## Entregables
 - El código del proyecto. 
