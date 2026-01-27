@@ -29,4 +29,16 @@ Este proyecto tiene como objetivo aplicar las herramientas del método Scrum en 
 - Antonio: Apoyo de tareas
 - Magaña: Presentación
 
-## Alcance
+## Entregables
+- El código del proyecto. 
+- Un README.md con: 
+   - Descripción del proyecto. 
+   - Instrucciones de ejecución. 
+   - Funcionalidades implementadas. 
+- El histórico de trabajo en GitHub (commits, issues, sprints). 
+- Una presentación final explicando: 
+   - Qué se ha construido (demo). 
+   - Cómo se ha trabajado con Scrum. 
+   - Cómo fue evolucionando el producto. 
+   - Qué dificultades han encontrado. 
+   - Qué mejorarían en un siguiente sprint. 
