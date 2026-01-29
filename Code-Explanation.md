@@ -1,9 +1,9 @@
-1. Metadatos
+# 1. Metadatos
 Las primeras líneas definen la codificación del archivo y un bloque de documentación. Esto no afecta la ejecución, pero sirve para identificar autor, fecha y propósito del script.
  
 •	# -*- coding: utf-8 -*-
 o	Permite usar acentos, emojis y caracteres especiales
-2. Importaciones
+# 2. Importaciones
 Se importan dos librerías:
 - streamlit: permite crear aplicaciones web interactivas directamente desde Python.
 - json: se utiliza para guardar y cargar el estado del tablero en archivos JSON.
