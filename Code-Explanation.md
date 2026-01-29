@@ -87,37 +87,55 @@ Qué se guarda aquí
 -load_board_once: carga un tablero desde un archivo JSON solo una vez.
 ## 6.1 Crear una Tarea
  
+<img width="921" height="238" alt="image" src="https://github.com/user-attachments/assets/502b8677-9edf-42b2-9da0-8ca977b1ef01" />
+
 •	Crea un diccionario con los datos de la tarea
 •	La añade SIEMPRE al Backlog
 •	Incrementa el ID para la siguiente tarea
 ## 6.2 Mover Tareas en columnas Kanban
  
+<img width="921" height="39" alt="image" src="https://github.com/user-attachments/assets/8de5fc98-e2b4-4585-9ef1-e9551f0e8a7c" />
+
 -	task: la tarea (diccionario)
 -	from_col: columna actual
 -	direction: Se define la dirección dependiendo de los inputs:
 -	-1 → izquierda
 -	+1 → derecha
  
+<img width="921" height="63" alt="image" src="https://github.com/user-attachments/assets/db58ef21-34e2-414c-b8a4-fda7fccf8323" />
+
 -	Busca la posición actual
 -	Calcula la nueva columna
  
+<img width="921" height="57" alt="image" src="https://github.com/user-attachments/assets/f60d86e4-4496-42eb-b951-bd011e320948" />
+
 -	Evita salirte del tablero
  
+<img width="921" height="79" alt="image" src="https://github.com/user-attachments/assets/a8f73050-30b4-45e4-a6f9-621f6755f1ac" />
+
 -	Aplica regla Kanban WIP
 -	Si se excede, bloquea el movimiento
  
+<img width="921" height="62" alt="image" src="https://github.com/user-attachments/assets/5ba05c5d-7f26-42f7-a7b8-d530fdc81d28" />
+
 -	Quita de una columna
 -	Añade a la siguiente
 ## 6.3 Eliminar Tarea
  
+<img width="921" height="57" alt="image" src="https://github.com/user-attachments/assets/3d42f877-6bf2-4b9b-8d80-df6c744efb87" />
+
 -	Borra la tarea de la columna actual
 ## 6.4 Guardar Tablero en JSON
  
+<img width="921" height="154" alt="image" src="https://github.com/user-attachments/assets/a5b78c0a-db2d-4215-8428-87766f166bb2" />
+
 -	Convierte el estado a JSON
 -	Genera un botón de descarga
 -	Permite guardar el progreso
 ## 6.5 Cargar Tablero desde JSON
  
+<img width="921" height="41" alt="image" src="https://github.com/user-attachments/assets/4c721864-4857-48f2-ba32-4d632cb422c3" />
+
 -	Lee archivo JSON
 -	Restaura:
 -	tareas
@@ -136,8 +154,12 @@ st.columns crea una columna visual por cada estado Kanban.
 Dentro de cada columna se renderizan las tareas como tarjetas HTML personalizadas.
 Cada tarjeta incluye botones para mover, editar o eliminar la tarea.
  
+<img width="921" height="36" alt="image" src="https://github.com/user-attachments/assets/126c26f1-61e9-4a01-9c41-8e90dcce9521" />
+
 -	Crea columnas visuales en pantalla
  
+<img width="921" height="35" alt="image" src="https://github.com/user-attachments/assets/c8d51f37-bf8c-4140-9a5c-7cba53a52956" />
+
 -	Recorre cada estado Kanban
 -	Dibuja tarjetas dentro
 # 9. Edición de Tareas
