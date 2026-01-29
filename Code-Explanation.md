@@ -45,14 +45,14 @@ Esto es el “mapa” del Kanban.
 # 5. Estado de la Aplicación (session_state)
 Streamlit no mantiene estado automáticamente entre interacciones. st.session_state se usa para almacenar:
 
-<img width="921" height="87" alt="image" src="https://github.com/user-attachments/assets/94885d30-cc85-475b-be41-f2a1860f4ea0" />
-
 - board: diccionario con las tareas por columna
 - next_id: identificador incremental para tareas
 - wip_limits: límite de trabajo en progreso por columna
 - editing_task: indica si una tarea está siendo editada
 - board_loaded: evita cargar múltiples veces un archivo JSON
  
+<img width="921" height="87" alt="image" src="https://github.com/user-attachments/assets/94885d30-cc85-475b-be41-f2a1860f4ea0" />
+
 Streamlit no recuerda nada entre clics si no usas esto.
 session_state es:
 •	una memoria persistente
@@ -60,16 +60,22 @@ session_state es:
 Qué se guarda aquí
 •	board
  
+<img width="921" height="135" alt="image" src="https://github.com/user-attachments/assets/8161d486-280a-4ecd-8999-013259d4a9d2" />
+
 •	→ Cada columna tiene una lista de tareas
 •	next_id
 o	Contador para dar IDs únicos
 •	wip_limits
 o	Límite de tareas por columna (WIP)
+
+<img width="921" height="57" alt="image" src="https://github.com/user-attachments/assets/89553c55-6583-427e-89c2-714ca644646a" />
  
 •	Guarda qué tarea se está editando
 •	Si es None, no hay edición activa
 •	Evita editar varias tareas a la vez
  
+<img width="921" height="60" alt="image" src="https://github.com/user-attachments/assets/384cd5a8-2fc4-487c-92d2-bbc92b3e91d8" />
+
 •	Evita que el archivo JSON se cargue varias veces
 •	Streamlit re-ejecuta el script muchas veces
 •	Esto es un candado lógico
