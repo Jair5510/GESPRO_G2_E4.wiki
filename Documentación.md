@@ -1,9 +1,11 @@
 # 1.0	Documentación del Repositorio
  
+<img width="921" height="267" alt="image" src="https://github.com/user-attachments/assets/ee855b85-28aa-47b2-a80b-aa0091fe916f" />
+
 La siguiente lista corresponde a la dirección de los archivos del repositorio:
 ## 1.	Repositorio
-		GitHub > GESPRO_G2_E4
-			Aquí se encuentran los siguientes archivos:
+GitHub > GESPRO_G2_E4
+        Aquí se encuentran los siguientes archivos:
 ## 1.1.	DS
 GitHub > GESPRO_G2_E4 > DS
 	Aquí se encuentra:
