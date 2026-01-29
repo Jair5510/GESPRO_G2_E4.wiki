@@ -79,71 +79,71 @@ Qué se guarda aquí
 -	Evita que el archivo JSON se cargue varias veces
 -	Streamlit re-ejecuta el script muchas veces
 -	Esto es un candado lógico
-6. Funciones Principales
-add_task: crea una nueva tarea y la añade al Backlog.
-move_task: mueve una tarea entre columnas respetando los límites WIP.
-delete_task: elimina una tarea.
-save_board: permite descargar el estado del tablero como archivo JSON.
-load_board_once: carga un tablero desde un archivo JSON solo una vez.
-6.1 Crear una Tarea
+# 6. Funciones Principales
+-add_task: crea una nueva tarea y la añade al Backlog.
+-move_task: mueve una tarea entre columnas respetando los límites WIP.
+-delete_task: elimina una tarea.
+-save_board: permite descargar el estado del tablero como archivo JSON.
+-load_board_once: carga un tablero desde un archivo JSON solo una vez.
+## 6.1 Crear una Tarea
  
 •	Crea un diccionario con los datos de la tarea
 •	La añade SIEMPRE al Backlog
 •	Incrementa el ID para la siguiente tarea
-6.2 Mover Tareas en columnas Kanban
+## 6.2 Mover Tareas en columnas Kanban
  
-•	task: la tarea (diccionario)
-•	from_col: columna actual
-•	direction: Se define la dirección dependiendo de los inputs:
-o	-1 → izquierda
-o	+1 → derecha
+-	task: la tarea (diccionario)
+-	from_col: columna actual
+-	direction: Se define la dirección dependiendo de los inputs:
+-	-1 → izquierda
+-	+1 → derecha
  
-•	Busca la posición actual
-•	Calcula la nueva columna
+-	Busca la posición actual
+-	Calcula la nueva columna
  
-•	Evita salirte del tablero
+-	Evita salirte del tablero
  
-•	Aplica regla Kanban WIP
-•	Si se excede, bloquea el movimiento
+-	Aplica regla Kanban WIP
+-	Si se excede, bloquea el movimiento
  
-•	Quita de una columna
-•	Añade a la siguiente
-6.3 Eliminar Tarea
+-	Quita de una columna
+-	Añade a la siguiente
+## 6.3 Eliminar Tarea
  
-•	Borra la tarea de la columna actual
-6.4 Guardar Tablero en JSON
+-	Borra la tarea de la columna actual
+## 6.4 Guardar Tablero en JSON
  
-•	Convierte el estado a JSON
-•	Genera un botón de descarga
-•	Permite guardar el progreso
-6.5 Cargar Tablero desde JSON
+-	Convierte el estado a JSON
+-	Genera un botón de descarga
+-	Permite guardar el progreso
+## 6.5 Cargar Tablero desde JSON
  
-•	Lee archivo JSON
-•	Restaura:
-o	tareas
-o	IDs
-o	límites WIP
-•	Se ejecuta solo una vez
-7. Sidebar (Barra Lateral)
+-	Lee archivo JSON
+-	Restaura:
+-	tareas
+-	IDs
+-	límites WIP
+-	Se ejecuta solo una vez
+# 7. Sidebar (Barra Lateral)
 La barra lateral contiene:
 - Formulario para crear nuevas tareas
 - Selectores de color para tarjetas
 - Configuración de límites WIP
 - Botón para guardar el tablero
 - Cargador de archivos para abrir tableros existentes
-8. Renderizado del Tablero
+# 8. Renderizado del Tablero
 st.columns crea una columna visual por cada estado Kanban.
 Dentro de cada columna se renderizan las tareas como tarjetas HTML personalizadas.
 Cada tarjeta incluye botones para mover, editar o eliminar la tarea.
  
-•	Crea columnas visuales en pantalla
+-	Crea columnas visuales en pantalla
  
-•	Recorre cada estado Kanban
-•	Dibuja tarjetas dentro
-9. Edición de Tareas
+-	Recorre cada estado Kanban
+-	Dibuja tarjetas dentro
+# 9. Edición de Tareas
 Cuando una tarea entra en modo edición, se muestran campos editables debajo de la tarjeta.
 El usuario puede guardar cambios o cancelar la edición.
-10. Flujo General
+# 10. Flujo General
 El usuario interactúa con botones y formularios.
 Cada acción modifica el session_state.
 Streamlit vuelve a renderizar la interfaz automáticamente, reflejando los cambios.
