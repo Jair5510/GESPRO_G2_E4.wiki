@@ -68,13 +68,13 @@ o	Contador para dar IDs únicos
 •	wip_limits
 o	Límite de tareas por columna (WIP)
 
-<img width="921" height="57" alt="image" src="https://github.com/user-attachments/assets/89553c55-6583-427e-89c2-714ca644646a" />
+<img width="921" height="57" alt="image" src="https://github.com/user-attachments/assets/4c7f1667-187a-4b01-bc7e-3c219fd1ee91" />
  
 •	Guarda qué tarea se está editando
 •	Si es None, no hay edición activa
 •	Evita editar varias tareas a la vez
  
-<img width="921" height="60" alt="image" src="https://github.com/user-attachments/assets/384cd5a8-2fc4-487c-92d2-bbc92b3e91d8" />
+<img width="921" height="60" alt="image" src="https://github.com/user-attachments/assets/9bfb90b0-3c00-4701-912e-c2f14082337e" />
 
 •	Evita que el archivo JSON se cargue varias veces
 •	Streamlit re-ejecuta el script muchas veces
