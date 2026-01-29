@@ -9,12 +9,12 @@ GitHub > GESPRO_G2_E4
 ## 1.1.	DS
 GitHub > GESPRO_G2_E4 > DS
 	Aquí se encuentra:
--Archivo .DS_Store
+-   Archivo .DS_Store
 ## 1.2.	DOCUMENTOS
 GitHub > GESPRO_G2_E4 > Documentos
 	Aquí se encuentran:
--Archivos PDF
--Presentación del proyecto
+-   Archivos PDF
+-   Presentación del proyecto
 ## 1.3.	IMAGES
 GitHub > GESPRO_G2_E4 > Images
 Aquí se encuentran:
