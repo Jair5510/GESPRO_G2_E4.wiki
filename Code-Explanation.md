@@ -1,6 +1,8 @@
 # 1. Metadatos
 Las primeras líneas definen la codificación del archivo y un bloque de documentación. Esto no afecta la ejecución, pero sirve para identificar autor, fecha y propósito del script.
  
+<img width="921" height="31" alt="image" src="https://github.com/user-attachments/assets/35209eed-d959-4680-ac2a-41e7488c497f" />
+
 •	# -*- coding: utf-8 -*-
 o	Permite usar acentos, emojis y caracteres especiales
 # 2. Importaciones
@@ -21,10 +23,9 @@ json
 o	guardar el tablero en un archivo
 o	cargarlo después
 •	Se usa para persistencia simple de datos
-3. Configuración de la Página
+# 3. Configuración de la Página
 st.set_page_config(layout='wide') configura la aplicación para usar todo el ancho del navegador, lo cual es ideal para un tablero Kanban con múltiples columnas.
  
-<img width="197" height="63" alt="image" src="https://github.com/user-attachments/assets/04f00279-d545-4a2e-8f35-92c1c38bf1a1" />
 
 Le dice a Streamlit:
 •	“Usa todo el ancho del navegador”
