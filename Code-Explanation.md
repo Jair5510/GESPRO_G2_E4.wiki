@@ -9,6 +9,8 @@ o	Permite usar acentos, emojis y caracteres especiales
 Se importan dos librerías:
 - streamlit: permite crear aplicaciones web interactivas directamente desde Python.
 - json: se utiliza para guardar y cargar el estado del tablero en archivos JSON.
+
+<img width="921" height="105" alt="image" src="https://github.com/user-attachments/assets/3344de6e-35bd-413d-81cd-95aa68b38688" />
  
 streamlit
 •	Es el motor de la página web
@@ -25,11 +27,11 @@ o	cargarlo después
 •	Se usa para persistencia simple de datos
 # 3. Configuración de la Página
 st.set_page_config(layout='wide') configura la aplicación para usar todo el ancho del navegador, lo cual es ideal para un tablero Kanban con múltiples columnas.
- 
 
 Le dice a Streamlit:
 •	“Usa todo el ancho del navegador”
-4. Definición de Columnas
+
+# 4. Definición de Columnas
 La lista COLUMNS define las etapas del flujo Kanban: Backlog, Ready, Ongoing, Deploy y Live. Estas columnas representan el estado de cada tarea.
  
 •	Es el flujo de trabajo
