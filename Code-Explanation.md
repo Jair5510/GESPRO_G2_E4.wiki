@@ -34,13 +34,19 @@ Le dice a Streamlit:
 # 4. Definición de Columnas
 La lista COLUMNS define las etapas del flujo Kanban: Backlog, Ready, Ongoing, Deploy y Live. Estas columnas representan el estado de cada tarea.
  
+<img width="921" height="90" alt="image" src="https://github.com/user-attachments/assets/d6372a8e-484e-40ab-ab83-25ad1ceb32cb" />
+
 •	Es el flujo de trabajo
 •	Cada string es una columna del tablero
 •	El orden IMPORTA
 o	Se usa para mover tareas izquierda/derecha
 Esto es el “mapa” del Kanban.
-5. Estado de la Aplicación (session_state)
+
+# 5. Estado de la Aplicación (session_state)
 Streamlit no mantiene estado automáticamente entre interacciones. st.session_state se usa para almacenar:
+
+<img width="921" height="87" alt="image" src="https://github.com/user-attachments/assets/94885d30-cc85-475b-be41-f2a1860f4ea0" />
+
 - board: diccionario con las tareas por columna
 - next_id: identificador incremental para tareas
 - wip_limits: límite de trabajo en progreso por columna
