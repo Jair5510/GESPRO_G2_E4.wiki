@@ -18,14 +18,14 @@ GitHub > GESPRO_G2_E4 > Documentos
 ## 1.3.	IMAGES
 GitHub > GESPRO_G2_E4 > Images
 Aquí se encuentran:
--Commits intermedios que requieran de registro fotográfico
+-    Commits intermedios que requieran de registro fotográfico
 
 ## 1.4.	PYTHON
 GitHub > GESPRO_G2_E4 > Python
 	Aquí se encuentran:
--Códigos del Backend 
--Usuarios
+-   Códigos del Backend 
+-   Usuarios
 ## 1.5.	README
 GitHub > GESPRO_G2_E4 > Readme
 	Aquí se encuentran:
--Archivo del Backend
+-   Archivo del Backend
