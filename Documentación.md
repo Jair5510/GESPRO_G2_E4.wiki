@@ -1,6 +1,6 @@
 # 1.0	Documentación del Repositorio
  
-<img width="921" height="267" alt="image" src="https://github.com/user-attachments/assets/ee855b85-28aa-47b2-a80b-aa0091fe916f" />
+<img width="1117" height="311" alt="image" src="https://github.com/user-attachments/assets/bf412204-4e7c-4a7a-9826-9a083d0152b1" />
 
 La siguiente lista corresponde a la dirección de los archivos del repositorio:
 ## 1.	Repositorio
@@ -25,7 +25,4 @@ GitHub > GESPRO_G2_E4 > Python
 	Aquí se encuentran:
 -   Códigos del Backend 
 -   Usuarios
-## 1.5.	README
-GitHub > GESPRO_G2_E4 > Readme
-	Aquí se encuentran:
--   Archivo del Backend
+
